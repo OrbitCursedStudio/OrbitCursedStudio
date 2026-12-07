@@ -2,11 +2,11 @@
 
 <h1 align="center">Orbit Cursed Studio</h1>
 <p align="center"><b>Strange little games. Free in your browser.</b><br>Original games you can play right now on a phone or a computer: no install, no account.</p>
-<p align="center"><a href="https://orbitcursedstudio.github.io/"><img alt="Play free" src="https://img.shields.io/badge/%E2%96%B6%20Play%20free-orbitcursedstudio.github.io-b06dff?style=for-the-badge"></a> <img alt="38 games" src="https://img.shields.io/badge/games-38-4df3ff?style=for-the-badge"> <img alt="New daily challenges" src="https://img.shields.io/badge/daily%20challenges-every%20day-ffb84d?style=for-the-badge"></p>
+<p align="center"><a href="https://orbitcursedstudio.github.io/"><b>▶ Play free at orbitcursedstudio.github.io</b></a><br>38 games · a new daily challenge every day · phone or computer</p>
 
 ## ✨ Start here
 
-| | | |
+| Game | Type | What it is |
 |---|---|---|
 | **[HEX ME!](https://orbitcursedstudio.github.io/games/hex-me/)** | Party tournament | Six Hexkin, three meddling Giants, four of 13 minigames. Grab crystals, hex your rivals, dodge the slams and win the most points. |
 | **[The Giant's Game](https://orbitcursedstudio.github.io/games/giants-game/)** | Party battle | A bored Giant drops four witches into his arena. Grab coins, hex your rivals and race for the Golden Medallion when the cage opens. Three rounds, one winner. |
