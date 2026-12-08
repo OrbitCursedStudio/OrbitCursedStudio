@@ -9,7 +9,6 @@
 | Game | Type | What it is |
 |---|---|---|
 | **[HEX ME!](https://orbitcursedstudio.github.io/games/hex-me/)** | Party tournament | Six Hexkin, three meddling Giants, four of 13 minigames. Grab crystals, hex your rivals, dodge the slams and win the most points. |
-| **[The Giant's Game](https://orbitcursedstudio.github.io/games/giants-game/)** | Party battle | A bored Giant drops four witches into his arena. Grab coins, hex your rivals and race for the Golden Medallion when the cage opens. Three rounds, one winner. |
 | **[Curfew Buck](https://orbitcursedstudio.github.io/curfew-buck/)** | Comedy stealth | Bowhunt the deer eating the subdivision's hostas, sell the meat, save Grandpa's woods. Don't let your ex see you. |
 | **[TUESDAY](https://orbitcursedstudio.github.io/tuesday-game/)** | Psychological horror | It is your first week at Heldwell, and your first week is your last. Finish your tasks, keep your head down, and don't get caught. |
 | **[Infinity](https://orbitcursedstudio.github.io/infinity-demo/)** | Pixel-art roguelike | A hardcore climb up a tower that swallowed dying worlds. Light the seals on each floor, read the boss's warnings, take the Stair up. Die and the save is gone. |
@@ -24,7 +23,6 @@
 | Game | Type | Plays on |
 |---|---|---|
 | **[HEX ME!](https://orbitcursedstudio.github.io/games/hex-me/)** | Party tournament | 📱 Phone + 🖥 computer |
-| **[The Giant's Game](https://orbitcursedstudio.github.io/games/giants-game/)** | Party battle | 📱 Phone + 🖥 computer |
 
 ### 🧩 Puzzle & strategy
 
